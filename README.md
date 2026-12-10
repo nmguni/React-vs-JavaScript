@@ -13,4 +13,9 @@
 
 #### Weather App
 
-images coming soon
+<p align="center">
+ <p>Javascript Weather </p>
+  <img src="images/js-weather.png" alt="javascript image" width="45%" />
+ <p>React Weather </p>
+<p> image coming soon..</p>
+</p>
