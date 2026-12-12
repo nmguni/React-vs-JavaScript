@@ -13,9 +13,18 @@
 
 #### Weather App
 
-<p align="center">
- <p>Javascript Weather </p>
+<div>
+<p>Javascript Weather </p>
   <img src="images/js-weather.png" alt="javascript image" width="45%" />
  <p>React Weather </p>
 <p> image coming soon..</p>
-</p>
+</div>
+
+#### Weather App
+
+<div>
+<p>Javascript Tic-Tac-Toe </p>
+  <img src="images/js-tic-tac-toe.png" alt="javascript image" width="45%" />
+ <p>React Tic-Tac-Toe </p>
+<p> image coming soon..</p>
+</div>

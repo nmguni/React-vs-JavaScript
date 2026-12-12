@@ -10,7 +10,7 @@ const startCells = [
 
 let go = "circle"
 
-infoDisplay.textContent = "Circle Goes First"
+infoDisplay.textContent = "circleCircle Goes First"
 
 function createBoard() {
 

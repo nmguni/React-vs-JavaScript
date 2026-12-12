@@ -6,6 +6,11 @@ body {
   align-items: center;
   flex-direction: column;
   height: 100vh;
+  font-family: "Jost", sans-serif;
+}
+
+p {
+  font-size: 18px;
 }
 
 #gameboard {
@@ -15,6 +20,10 @@ body {
   display: flex;
   flex-wrap: wrap;
   border: solid 1px black;
+
+  box-shadow:
+    0 3px 6px rgba(0, 0, 0, 0.16),
+    0 3px 6px rgba(0, 0, 0, 0.23);
 }
 
 .squar {
@@ -34,7 +43,7 @@ body {
   width: 90px;
 
   border-radius: 50%;
-  border: 15px solid blue;
+  border: 15px solid rgb(1, 87, 155);
   box-sizing: border-box;
 }
 
@@ -49,7 +58,7 @@ body {
 .cross:after {
   content: "";
   position: absolute;
-  background-color: red;
+  background-color: rgb(192, 57, 43);
 }
 
 .cross:before {
